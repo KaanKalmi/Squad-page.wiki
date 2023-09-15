@@ -13,11 +13,14 @@ Lay-out schetsen
 <img width="738" alt="Lay-out_Akiko" src="https://github.com/KaanKalmi/Squad-page/assets/144000242/f7c3ac7d-adb5-4577-b4c9-2dde8beee49f">
 
 Design schets
-<img width="1680" alt="Scherm­afbeelding 2023-09-15 om 09 54 42" src="https://github.com/KaanKalmi/Squad-page/assets/144000242/5df3a24d-92fc-4c1d-a714-30f1fa060041">
+<img width="1680" alt="design_schets_Anna-Kyra src="https://github.com/KaanKalmi/Squad-page/assets/144000242/5df3a24d-92fc-4c1d-a714-30f1fa060041">
 *Hover is kleurrijk!
 
 Lay-out Def
 <img width="827" alt="Lay-out_def_Akiko" src="https://github.com/KaanKalmi/Squad-page/assets/144000242/3c93f888-29b7-4d89-9c3e-5615137442aa">
+
+Moodboard
+<img width="1015" alt="Moodboard_Anna-Kyra" src="https://github.com/KaanKalmi/Squad-page/assets/144000242/1b13e112-b489-4df0-8875-067e628488cf">
 
 Mugshot schetsen
 ![Schetsen_background](https://github.com/KaanKalmi/Squad-page/assets/144000242/fbcc06bc-5ae3-4cb6-afab-16cf1d69e3fc)
