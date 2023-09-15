@@ -5,12 +5,19 @@ Snelle schetsen
 ![Snelle_schets_Akiko](https://github.com/KaanKalmi/Squad-page/assets/144000242/45def54d-59b7-4268-b8ce-204d694dee64)
 ![Snelle_schets_Anna-Kyra](https://github.com/KaanKalmi/Squad-page/assets/144000242/d0b0e79c-0a0b-4eb3-91ab-2a5b0b4bdd21)
 
-
 Breakdown schetsen
 ![Breakdown_schets_Kaan](https://github.com/KaanKalmi/Squad-page/assets/144000242/b2c9cca7-6161-4fa7-9604-409f78bc37ca)
 
 Lay-out schetsen
+![Lay-out_Kaan](https://github.com/KaanKalmi/Squad-page/assets/144000242/614a137c-3778-4d1f-bb78-96686516c985)
+<img width="738" alt="Lay-out_Akiko" src="https://github.com/KaanKalmi/Squad-page/assets/144000242/f7c3ac7d-adb5-4577-b4c9-2dde8beee49f">
 
+Design schets
+<img width="1680" alt="Scherm­afbeelding 2023-09-15 om 09 54 42" src="https://github.com/KaanKalmi/Squad-page/assets/144000242/5df3a24d-92fc-4c1d-a714-30f1fa060041">
+*Hover is kleurrijk!
+
+Lay-out Def
+<img width="827" alt="Lay-out_def_Akiko" src="https://github.com/KaanKalmi/Squad-page/assets/144000242/3c93f888-29b7-4d89-9c3e-5615137442aa">
 
 Mugshot schetsen
 ![Schetsen_background](https://github.com/KaanKalmi/Squad-page/assets/144000242/fbcc06bc-5ae3-4cb6-afab-16cf1d69e3fc)
