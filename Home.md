@@ -1,3 +1,12 @@
+Snelle schetsen
+![Snelle_schets_Akiko](https://github.com/KaanKalmi/Squad-page/assets/144000242/45def54d-59b7-4268-b8ce-204d694dee64)
+![Snelle_schets_Anna-Kyra](https://github.com/KaanKalmi/Squad-page/assets/144000242/d0b0e79c-0a0b-4eb3-91ab-2a5b0b4bdd21)
+
+
+Breakdown schetsen
+![Breakdown_schets_Kaan](https://github.com/KaanKalmi/Squad-page/assets/144000242/b2c9cca7-6161-4fa7-9604-409f78bc37ca)
+
+
 Mugshot schetsen
 ![Schetsen_background](https://github.com/KaanKalmi/Squad-page/assets/144000242/fbcc06bc-5ae3-4cb6-afab-16cf1d69e3fc)
 
