@@ -4,7 +4,8 @@
 -Mijn doel was om mij meer te richten op het design (dat is ook gelukt) om meer te coderen is niet gelukt.
 
 
-## Anna-Kyra  Niet zelf gehaald, wel meegekeken. Ik zou de volgende keer niet in zo'n korte zo veel schetsen maken. Ik zou voor de volgende keer meer in het code willen duiken die waarmee ik nog niet zoveel heb gewerkt. Ik had het misschien alleen bij het de schetsen kunnen houden en niet in te kleuren. Wat minder out of the box in de design denken, en iets meer haalbaarder maken, ook al heb ik het wel af kunnen maken.
+## Anna-Kyra  
+Niet zelf gehaald, wel meegekeken. Ik zou de volgende keer niet in zo'n korte zo veel schetsen maken. Ik zou voor de volgende keer meer in het code willen duiken die waarmee ik nog niet zoveel heb gewerkt. Ik had het misschien alleen bij het de schetsen kunnen houden en niet in te kleuren. Wat minder out of the box in de design denken, en iets meer haalbaarder maken, ook al heb ik het wel af kunnen maken.
 
 
 ## Kaan
