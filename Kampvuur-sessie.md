@@ -25,19 +25,19 @@ Achteraf was het beter geweest dat iedereen iets deed waar die nog niet goed in 
 -het samenwerken is goed gegaan heb geen op of aanmerkingen
 
 **# RONDE 2:**
-Anna-Kyra:
+# Anna-Kyra:
 -Tip: Je kon de kleinere taken (zoals foto`s maken) aan de groep over laten zodat je niet een te grote workload op jezelf hebt. (Dit is meer bedoeld voor als je het niet had kunnen halen met de tekeningen)
 -Top: Samenwerking/Communicatie, Brainstormen
 
-Akiko:
+# Akiko:
 -Tip: Ik had wat Kaan kunnen laten zien hoe het proces van designen gaat en hoe ik op het design ben gekomen en wat uitleg over Figma. 
 -Top: Communicatie, Uitleggen van hoe de design werktte voor kaan
 
-Kaan:
+# Kaan:
 -Tip: Iets vaker in de groep zelf coderen ipv thuis. Het is niet slecht, maar het zou wel de anderen kunnen helpen met beter begrijpen van hoe je moet coderen.
 -Top: Communicatie
 
-Nevayo:
+# Nevayo:
 -Tip: Je kan wat vaker mensen vragen over hoe/wat ze het hebben gedaan zodat je je doelen sneller kan bereiken
 -Top: Initiatief genomen om te coderen in css en ook snel vragen te stellen aan anderen over hoe/wat er gedaan moet worden.
 
