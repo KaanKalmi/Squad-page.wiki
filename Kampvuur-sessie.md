@@ -24,7 +24,8 @@ Achteraf was het beter geweest dat iedereen iets deed waar die nog niet goed in 
 -ik zou de volgende meer aanwezig willen zijn maar wegens prive omstandigheden was dat niet mogelijk dus moest ik een deel missen 
 -het samenwerken is goed gegaan heb geen op of aanmerkingen
 
-**# RONDE 2:**
+# ** RONDE 2:**
+
 # Anna-Kyra:
 -Tip: Je kon de kleinere taken (zoals foto`s maken) aan de groep over laten zodat je niet een te grote workload op jezelf hebt. (Dit is meer bedoeld voor als je het niet had kunnen halen met de tekeningen)
 -Top: Samenwerking/Communicatie, Brainstormen
