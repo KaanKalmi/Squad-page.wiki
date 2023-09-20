@@ -1,4 +1,11 @@
 # **RONDE 1:**
+
+## Hoe ging de samenwerking? 
+Begin ging een beetje stroef, maar daarna ging het best soepel. Af en toe discussies, maar we kwamen er samen uit. Iedereen zei wat die vond. Je hoeften niemand te pushen, iedereen deed wat die moest doen.
+
+## Hebben we de doelen behaald die in ons teamcanvas staan? 
+Achteraf was het beter geweest dat iedereen iets deed waar die nog niet goed in was, zodat we de doelen van het teamcanvas konden behalen.
+
 ## Akiko:
 -Volgende keer zou ik mij naast het design (layout) ook meer focussen op het coderen. Bijvoorbeeld samen aan de code werken (met teamgenoot).
 -Mijn doel was om mij meer te richten op het design (dat is ook gelukt) om meer te coderen is niet gelukt.
