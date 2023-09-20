@@ -28,4 +28,39 @@
 ## Mugshot ingekleurd
 ![e656b250-725c-4ff6-a645-e2f4113a24e7](https://github.com/KaanKalmi/Squad-page/assets/144000242/786bd671-f312-47c5-bb2f-36c7eab9090e)
 
+# Kampvuur sessie
+
+Hoe ging de samenwerking?
+Begin ging een beetje stroef, maar daarna ging het best soepel.
+Af en toe discussies, maar we kwamen er samen uit.
+Iedereen zei wat die vond.
+Je hoeften niemand te pushen, iedereen deed wat die moest doen.
+
+
+Hebben we de doelen behaald die in ons teamcanvas staan? 
+Achteraf was het beter geweest dat iedereen iets deed waar die nog niet goed in was, 
+zodat we de doelen van het teamcanvas konden behalen.
+
+**Personal goals:**
+Kaan: gehaald
+
+Nevayo:
+
+Akiko: 
+
+Anna-Kyra: Niet zelf gehaald, wel meegekeken.
+
+
+**Needs and expectations:**
+
+****
+
+Kaan:
+
+Nevayo:
+
+Akiko:
+
+Anna-Kyra:
+
 
