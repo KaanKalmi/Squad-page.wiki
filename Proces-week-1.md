@@ -41,6 +41,7 @@ Hebben we de doelen behaald die in ons teamcanvas staan?
 Achteraf was het beter geweest dat iedereen iets deed waar die nog niet goed in was, 
 zodat we de doelen van het teamcanvas konden behalen.
 
+
 **Personal goals:**
 Kaan: Gehaald
 
