@@ -21,7 +21,8 @@ Achteraf was het beter geweest dat iedereen iets deed waar die nog niet goed in 
 -De samenwerking in onze team vond ik vrijwel perfect, alles was goed gecommuniceerd, iedereen was open om compromissen te sluiten met elkaar en uit te leggen hoe en wat etc.
 
 ## Nevayo:
--
+-ik zou de volgende meer aanwezig willen zijn maar wegens prive omstandigheden was dat niet mogelijk dus moest ik een deel missen 
+-het samenwerken is goed gegaan heb geen op of aanmerkingen
 
 **# RONDE 2:**
 Anna-Kyra:
