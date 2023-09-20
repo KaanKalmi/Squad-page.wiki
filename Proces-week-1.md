@@ -42,7 +42,7 @@ Achteraf was het beter geweest dat iedereen iets deed waar die nog niet goed in 
 zodat we de doelen van het teamcanvas konden behalen.
 
 **Personal goals:**
-Kaan: gehaald
+Kaan: Gehaald
 
 Nevayo:
 
