@@ -33,7 +33,7 @@ Achteraf was het beter geweest dat iedereen iets deed waar die nog niet goed in 
 -Top: Samenwerking/Communicatie, Brainstormen
 
 ## Akiko:
--Tip: Ik had wat Kaan kunnen laten zien hoe het proces van designen gaat en hoe ik op het design ben gekomen en wat uitleg over Figma. 
+-Tip: Ik had wat Kaan kunnen laten zien hoe het proces van designen gaat en hoe ik op het design ben gekomen en wat uitleg over Figma.
 -Top: Communicatie, Uitleggen van hoe de design werktte voor kaan
 
 ## Kaan:
