@@ -24,11 +24,14 @@
 # Anna-Kyra 
 
 ## Schetsen (8)
+![Snelle_schets_Anna-Kyra](https://github.com/KaanKalmi/Squad-page/assets/144000242/d0b0e79c-0a0b-4eb3-91ab-2a5b0b4bdd21)
 
 ## Schetsen
+![Schetsen_background](https://github.com/KaanKalmi/Squad-page/assets/144000242/fbcc06bc-5ae3-4cb6-afab-16cf1d69e3fc)
 
 ## Adobe XD design idee
-
+<img width="1680" alt="design_schets_Anna-Kyra src="https://github.com/KaanKalmi/Squad-page/assets/144000242/5df3a24d-92fc-4c1d-a714-30f1fa060041">
+*Hover is kleurrijk!
 
 
 
