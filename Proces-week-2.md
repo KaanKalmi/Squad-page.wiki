@@ -1,14 +1,14 @@
 Akiko
 
-Figma (layout) other devices
+# Figma layout
 
 <img width="915" alt="Scherm­afbeelding 2023-09-20 om 11 52 25" src="https://github.com/KaanKalmi/Squad-page/assets/144008863/00285260-dd06-49ce-8580-59802d3a9698">
 
-Task management (team)
+## Task management (team)
 
 <img width="1439" alt="Scherm­afbeelding 2023-09-20 om 11 39 27" src="https://github.com/KaanKalmi/Squad-page/assets/144008863/2f3299e7-bd6a-4fbf-bae6-997ca256b4b7">
 
-Team canvas
+### Team canvas
 
 https://miro.com/welcomeonboard/RmdiTUNDNnBBRHh3WkFGVmNVQzJVYVFKczdvUlc3VWRPejhHU3cxOVE4SnJjejgxeHBWTzlZZVJHWFVMN3k2ZHwzNDU4NzY0NTYzNTk4OTIzMTQ4fDI=?share_link_id=130762852687
 
