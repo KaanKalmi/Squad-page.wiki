@@ -1,5 +1,3 @@
-# Akiko
-
 ##  Schetsen (8) 
 
 ![8 schetsen](https://github.com/KaanKalmi/Squad-page/assets/144008863/39835064-2ff6-4f41-8b63-5abd3532dd09)
@@ -19,9 +17,7 @@
 
 ### Team canvas
 <img width="813" alt="Scherm­afbeelding 2023-09-21 om 11 05 20" src="https://github.com/KaanKalmi/Squad-page/assets/144008863/d7f44197-c00d-46f7-a815-bb1effe3f496">
-
-
-# Anna-Kyra 
+ 
 
 ## Schetsen (8)
 ![Snelle_schets_Anna-Kyra](https://github.com/KaanKalmi/Squad-page/assets/144000242/d0b0e79c-0a0b-4eb3-91ab-2a5b0b4bdd21)
