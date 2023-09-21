@@ -1,5 +1,13 @@
 Akiko
 
+# Schetsen (8) 
+
+![8 schetsen](https://github.com/KaanKalmi/Squad-page/assets/144008863/39835064-2ff6-4f41-8b63-5abd3532dd09)
+
+# Schetsen
+
+![Schets (tekening + kader)](https://github.com/KaanKalmi/Squad-page/assets/144008863/b2b25c00-23a9-462a-8f56-ff3ddf4c97ca)
+
 # Figma layout
 
 <img width="915" alt="Scherm­afbeelding 2023-09-20 om 11 52 25" src="https://github.com/KaanKalmi/Squad-page/assets/144008863/00285260-dd06-49ce-8580-59802d3a9698">
