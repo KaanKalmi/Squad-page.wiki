@@ -20,7 +20,8 @@
 ### Team canvas
 <img width="813" alt="Scherm­afbeelding 2023-09-21 om 11 05 20" src="https://github.com/KaanKalmi/Squad-page/assets/144008863/d7f44197-c00d-46f7-a815-bb1effe3f496">
 
-#Anna-Kyra 
+
+# Anna-Kyra 
 
 
 
