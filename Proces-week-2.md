@@ -14,11 +14,10 @@ Akiko
 
 ## Task management (team)
 
-<img width="1439" alt="Scherm­afbeelding 2023-09-20 om 11 39 27" src="https://github.com/KaanKalmi/Squad-page/assets/144008863/2f3299e7-bd6a-4fbf-bae6-997ca256b4b7">
+<img width="1439" alt="Scherm­afbeelding 2023-09-20 om 11 39 27" src="https://github.com/KaanKalmi/Squad-page/assets/144008
 
 ### Team canvas
+<img width="813" alt="Scherm­afbeelding 2023-09-21 om 11 05 20" src="https://github.com/KaanKalmi/Squad-page/assets/144008863/d7f44197-c00d-46f7-a815-bb1effe3f496">
 
-https://miro.com/welcomeonboard/RmdiTUNDNnBBRHh3WkFGVmNVQzJVYVFKczdvUlc3VWRPejhHU3cxOVE4SnJjejgxeHBWTzlZZVJHWFVMN3k2ZHwzNDU4NzY0NTYzNTk4OTIzMTQ4fDI=?share_link_id=130762852687
 
-<img width="709" alt="Scherm­afbeelding 2023-09-21 om 10 02 19" src="https://github.com/KaanKalmi/Squad-page/assets/144008863/073df919-c423-48e5-8326-d35881f65c77">
 
