@@ -2,7 +2,7 @@
 
 **Website link:** https://kaankalmi.github.io/Squad-page/ 
 
-**Menu:**
+## Menu:
 
 [Analyseren](https://github.com/KaanKalmi/Squad-page/wiki/🔎Analyseren)
 
